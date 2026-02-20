@@ -1,0 +1,1579 @@
+
+.top_nav{
+    width: 100%;
+    height: 36px;
+    background: #fff;
+    line-height: 36px;
+    font-size: 14px;
+    border-bottom: .5px solid rgba(0,0,0,.06);
+    color: #505259;
+    font-family: 微软雅黑;
+    text-align: center;
+    margin: 0 auto;
+}
+.top_nav .main_nav{
+    width: 1512px;
+    margin: 0 auto;
+}
+.top_nav .main_nav .left_nav{
+    width: 650px;
+    float: left;
+}
+.top_nav .main_nav .left_nav ul>li{
+    float: left;
+}
+.top_nav .main_nav .left_nav ul .denglu{
+    margin: 0 5px;
+    color: #f10215;
+}
+.top_nav .main_nav .left_nav ul li:hover{
+    color: #f10215;
+}
+.top_nav .main_nav .left_nav .break_line{
+    margin: 0 15px;
+}
+/* 如果你希望二级菜单有自己的 hover 效果 */
+/* .top_nav .left_nav .anchor_area:hover .main_area ul li {
+    color: black; 
+} */
+
+/* 地区的二级菜单 */
+
+.top_nav .left_nav .anchor_area{
+    float: left;
+    position: relative;
+    box-sizing: border-box;
+}
+.top_nav .left_nav .anchor_area:hover{
+    border: .5px solid rgba(0,0,0,.06);
+    border-bottom: none;
+    border-top: none;
+    
+}
+.top_nav .left_nav .anchor_area:hover .main_area{
+    display: block;
+    background-color: white;
+
+}
+.top_nav .left_nav .anchor_area a:hover{
+    color: #f10215;
+}
+.top_nav .left_nav .anchor_area .main_area{
+    width: 100px;
+    position: absolute;
+    border: .5px solid rgba(0,0,0,.06);
+    padding: 10px;
+    box-sizing: border-box;
+    display: none;
+    left: -0.5px;
+    z-index: 3;
+}
+.top_nav .left_nav .anchor_area .main_area ul li{
+    float: none;
+    margin: 2px auto;
+}
+.top_nav .left_nav .anchor_area:hover .main_area ul .selected {
+    color: #fff; /* 如果你希望二级菜单有自己的 hover 效果 */
+    width: 90px;
+}
+.top_nav .left_nav .anchor_area .main_area ul .selected>a{
+    display: block;
+    width: 80px;
+    background-color: #f10215;
+    color: #fff;
+    border-radius: 5px;
+    padding: 0 3px;
+    box-sizing: border-box;
+}
+.top_nav .left_nav .anchor_area .main_area ul li:hover{
+    color: #f10215;
+}
+.top_nav .left_nav .anchor_area .main_area ul .selected a:hover{
+    color: white;
+}
+.top_nav .left_nav .anchor_area:hover .main_area::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    top: -2px;
+    left: 0;
+}
+/* 三级菜单 */
+
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name{
+    position: absolute;
+    width: 425px;
+    height: 280px;
+    left: 0;
+    top: -1px;
+    background-color: white;
+    /* z-index: -5; */
+    display: none;
+    border: .5px solid rgba(0,0,0,.06);
+    z-index: -2;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .left{
+    float: left;
+    width: 99px;
+    height: 280px;
+    /* background-color: cadetblue; */
+}.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right{
+    overflow: hidden;
+    /* background-color: black; */
+    
+    margin-top: 15px;
+    padding: 0 5px;
+    border-left: .5px solid rgba(0,0,0,.06);
+
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name ul li a{
+    color: #505259;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul li{
+    float: left;
+    width: 50px;
+    margin: 0px 5px;
+    border-radius: 5px;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul li:hover{
+    background-color: lightgray;
+    color: #f10215;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul li:hover a{
+    color: #f10215;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn:hover{
+    border-right: none;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn:hover .area_name{
+    display: block;
+    border-top: none;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul .selected{
+    background-color: #f10215;
+    color: #fff;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul .selected a{
+    color: white;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul .selected>a{
+    display: inline;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul .selected:hover{
+    background-color: #f10215;
+    color: #fff;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul .selected:hover a{
+    color: white;
+}
+.top_nav .main_nav .left_nav .anchor_area .main_area .ch-cn .area_name .right ul .selected a.cn:hover{
+    color: #fff;
+}
+
+/* 右侧导航栏 */
+
+.top_nav .main_nav .right_nav{
+    width: 727px;
+    float: right;
+    /* background-color: cornflowerblue; */
+}
+.top_nav .main_nav .right_nav ul .icon-gouwuche2{
+    color: coral;
+}
+.top_nav .main_nav .right_nav ul .break_line{
+    margin: 14px .5px 0 0 !important;
+    overflow: hidden;
+    margin: 14px 1px 0 0;
+    width: .5px;
+    height: 8px;
+    background-color: rgba(0, 0, 0, .2);
+}
+.top_nav .main_nav .right_nav ul li{
+    float: left;
+    /* margin: 0 12px; */
+    width: 90px;
+}
+/* 规避二级菜单与父元素hover元素混淆的情况 */
+.top_nav .main_nav .right_nav ul li a:hover{ 
+    color: #f10215;
+}
+
+/* 我的京东 */
+.top_nav .main_nav .right_nav ul .myjd:hover .myjd_menu{
+    display: block;
+}
+.top_nav .main_nav .right_nav ul .myjd:hover .myjd_menu::after{
+    content: "";
+    display: block;
+    position: absolute;
+    width: 90px;
+    height: 3px;
+    background-color: white;
+    top: -2px;
+    left: 0;
+}
+
+.top_nav .main_nav .right_nav ul .myjd{
+    position: relative;
+}
+.top_nav .main_nav .right_nav ul .myjd .myjd_menu{
+    position: absolute;
+    width: 320px;
+    /* background-color: aqua; */
+    background: white;
+    left: -0.5px;
+    display: none;
+    z-index: 3;
+}
+.top_nav .main_nav .right_nav ul .myjd .myjd_menu .second{
+    width: 100%;
+    margin: 5px auto;
+    border-bottom: .5px solid rgba(0,0,0,.06);
+}
+.top_nav .main_nav .right_nav ul .myjd .myjd_menu .second ul li{
+    display: block;
+    width: 85px;
+    margin: 0 5px;
+    
+}
+.top_nav .main_nav .right_nav ul .myjd .myjd_menu .bottom{
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* 企业采购 */
+.top_nav .main_nav .right_nav ul .enterprise:hover .enter_menu{
+    display: block;
+}
+.top_nav .main_nav .right_nav ul .enterprise:hover .enter_menu::after{
+    content: "";
+    display: block;
+    width: 89px;
+    height: 3px;
+    position: absolute;
+    background-color: white;
+    top: -2px;
+    left: 0;
+}
+.top_nav .main_nav .right_nav ul .enterprise{
+    position: relative;
+}
+.top_nav .main_nav .right_nav ul .enterprise .enter_menu{
+    position: absolute;
+    width: 240px;
+    background-color: white;
+    display: none;
+    left: -0.5px;
+    z-index: 3;
+}
+.top_nav .main_nav .right_nav ul .enterprise .enter_menu ul li{
+    float: left;
+    width: auto;
+    margin: 0 7px;
+    
+}
+
+/* 商家服务 */
+
+.top_nav .main_nav .right_nav ul .merchant:hover .mer_menu{
+    display: block;
+}
+.top_nav .main_nav .right_nav ul .merchant:hover .mer_menu::after{
+    content: "";
+    display: block;
+    width: 88.5px;
+    height: 3px;
+    position: absolute;
+    background-color: white;
+    top: -2px;
+    left: 85.5px;
+}
+.top_nav .main_nav .right_nav ul .merchant{
+    position: relative;
+}
+.top_nav .main_nav .right_nav ul .merchant .mer_menu{
+    position: absolute;
+    width: 175px;
+    left: -85.5px;
+    background-color: white;
+    display: none;
+    padding: 10px;
+    border-top-right-radius: 0;
+    border-top-left-radius: 7px;
+    z-index: 3;
+}
+.top_nav .main_nav .right_nav ul .merchant .mer_menu ul li{
+    float: left;
+    width: auto;
+    margin: 0 6px;
+}
+
+/* 网站导航 */
+
+.top_nav .main_nav .right_nav ul .webNav:hover .web_menu{
+    display: block;
+}
+.top_nav .main_nav .right_nav ul .webNav:hover .web_menu::after{
+    content: "";
+    display: block;
+    width: 89px;
+    height: 3px;
+    position: absolute;
+    background-color: white;
+    right: 78.5px;
+    top: -2px;
+}
+.top_nav .main_nav .right_nav ul .webNav{
+    position: relative;
+}
+.top_nav .main_nav .right_nav ul .webNav .web_menu{
+    position: absolute;
+    width: 1177px;
+    background-color: white;
+    left: -1009px;
+    border-top-right-radius: 0;
+    border-top-left-radius: 7px;
+    display: none;
+    z-index: 3;
+}
+.top_nav .main_nav .right_nav ul .webNav .web_menu .web_sec{
+    width: 280px;
+    border-right: .5px solid rgba(0,0,0,.06);
+    float: left;
+    /* margin-left: 10px; */
+    padding: 5px;
+    box-sizing: border-box;
+}
+.top_nav .main_nav .right_nav ul .webNav .web_menu .web_sec h5{
+    display: block;
+    text-align: left;
+    margin-left: 16px;
+    /* padding: 7px; */
+    font-weight: bolder;
+}
+.top_nav .main_nav .right_nav ul .webNav .web_menu .web_sec ul li{
+    float: left;
+    width: auto;
+    margin: 0 12px;
+}
+.top_nav .main_nav .right_nav ul .webNav .web_menu .more{
+    border-right: none;
+}
+
+/* 手机京东 */
+
+.top_nav .main_nav .right_nav ul .phone_jd:hover .ph_menu{
+    display: block;
+}
+.top_nav .main_nav .right_nav ul .phone_jd{
+    position: relative;
+}
+.top_nav .main_nav .right_nav ul .phone_jd:hover .ph_menu::after{
+    content: "";
+    display: block;
+    position: absolute;
+    width: 89.5px;
+    height: 3px;
+    background-color: white;
+    top: -2px;
+    left: 127.5px;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu{
+    position: absolute;
+    width: 218px;
+    /* height: 250px; */
+    left: -128px;
+    background-color: white;
+    border-top-right-radius: 0;
+    border-top-left-radius: 7px;
+    padding: 10px;
+    display: none;
+    z-index: 3;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec{
+    /* height: 50px; */
+    height: 65px;
+    /* overflow: hidden */
+    font-size: 12px;
+    margin: 10px auto;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .QR{
+    float: left;
+    width: 65px;
+    height: 65px;
+    background-color: lightgray;
+    border-radius: 5px;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .decr{
+    float: left;
+    width: 130px;
+    
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .QR img{
+    width: 60px;
+    margin-top: 3px;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .decr h5{
+    display: block;
+    height: 22px;
+    margin-top: -9px ;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .decr p{
+    display: block;
+    height: 22px;
+    color: #f10215;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .decr .spirit{
+    height: 22px;
+    width: 130px;
+    margin-top: 8px;
+    margin-left: 15px;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .decr .spirit .spri1{
+    width: 20px;
+    height: 20px;
+    background: url("../imgs/QR_code/sprite_mobile@2x.png");
+    background-repeat: no-repeat;
+    background-size: 20px;
+    background-position: 0 0;
+    float: left;
+    margin: 0 3px;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .decr .spirit .spri2{
+    width: 20px;
+    height: 20px;
+    background: url("../imgs/QR_code/sprite_mobile@2x.png");
+    background-repeat: no-repeat;
+    background-size: 20px;
+    background-position: 0 -21px;
+    float: left;
+    margin: 0 3px;
+}
+.top_nav .main_nav .right_nav ul .phone_jd  .ph_menu .ph_sec .decr .spirit .spri3{
+    width: 20px;
+    height: 20px;
+    background: url("../imgs/QR_code/sprite_mobile@2x.png");
+    background-repeat: no-repeat;
+    background-size: 20px;
+    background-position: 0 -42px;
+    float: left;
+    margin: 0 3px;
+}
+
+.main{
+    width: 100%;
+    max-width: 1644px;
+    /* height: 800px; */
+    background: linear-gradient(to right,#f6fdfe,#fef6f9,#fff7fa,#fffbfd);
+    position: relative;
+    margin: 0 auto;
+}
+
+/* 横幅 */
+
+.banner{
+    width: 1644px;
+    height: 134px;
+    background: linear-gradient(to right,#f6fdfe,#fef6f9,#fff7fa,#fffbfd);
+    margin: 0 auto;
+}
+.banner .inner{
+    width: 1496px;
+    height: 134px;
+    margin: 0 auto;
+}
+.banner .inner .logo h1{
+    display: none;
+}
+.banner .inner a{
+    /* display: inline-block; */
+    float: left;
+}
+.banner .inner .logo{
+    width: 210px;
+    height: 134px;
+    background: url("../imgs/logo.png");
+    background-repeat: no-repeat;
+    background-size: 267px;
+    background-position: -20px 24px;
+}
+
+/* 搜索框 */
+
+.banner .main_input{
+    width: 870px;
+    /* height: 80px; */
+    /* background-color: cornflowerblue; */
+    float: left;
+    margin-left: 55px;
+    margin-top: 30px;
+    position: relative;
+}
+.banner .main_input .inp{
+    width: 100%;
+    height: 44px;
+    border: 2px solid #ff0f23;
+    border-radius: 10px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: white;
+}
+.banner .main_input .inp .sec_inp{
+    margin: 0 5px;
+}
+.banner .main_input .inp .select:hover .sel_menu{
+    display: block;
+}
+.banner .main_input .inp .select{
+    font-size: 12px;
+    font-weight: bolder;
+    float: left;
+    width: 60px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    margin: 0 5px;
+    position: relative;
+}
+.banner .main_input .inp .select .sel_menu{
+    width: 75px;
+    background-color: white;
+    position: absolute;
+    top: 50px;
+    left: -8px;
+    border-radius: 7px;
+    padding: 3px;
+    display: none;
+}
+.banner .main_input .inp .select .sel_menu span{
+    display: block;
+    border-radius: 7px;
+}
+.banner .main_input .inp .select .sel_menu .selected{
+    border: 1px solid #ff0f23;
+    background-color: #ff0f233b;
+    color: #ff0f23;
+}
+
+/* 里搜索框 */
+
+.banner .main_input .inp .search{
+    width: 625px;
+    height: 40px;
+    float: left;
+    margin-left: 30px;
+}
+.banner .main_input .inp .search input{
+    width: 100%;
+    height: 40px;
+    padding: 0;
+}
+
+/* 相机 */
+
+.banner .main_input .inp .camera{
+    width: 28px;
+    height: 28px;
+    float: left;
+    margin-top: 6px;
+    margin-left: 15px;
+}
+.banner .main_input .inp .camera img{
+    width: 25px;
+}
+
+/* 按钮 */
+
+.banner .main_input .inp .but{
+    width: 78px;
+    float: right;
+    border-radius: 7px;
+    background-color: #ff0f23;
+    margin-top: 1.5px;
+    
+}
+.banner .main_input .inp .but button{
+    width: 100%;
+    height: 37px;
+    border-radius: 10px;
+    background-color: #ff0f23;
+    color: white;
+    font-weight: bolder;
+    line-height: 38px;
+    font-size: 17px;
+}
+
+/* 京言AI */
+
+.banner .main_input .jingyan{
+    width: 100px;
+    height: 42px;
+    border-radius: 7px;
+    color: #ff477f;
+    border: 1px solid #ff477f;
+    position: absolute;
+    right: -125px;
+    top: 1px;
+    text-align: center;
+    line-height: 42px;
+    font-weight: bolder;
+    font-size: 17px;
+}
+.banner .main_input .jingyan span{
+    margin-left: 3px;
+}
+/* 搜索框下面的导航栏 */
+
+.banner .main_input .inp_nav{
+    font-size: 12px;
+    width: 100%;
+    position: absolute;
+    top: 55px;
+    left: 5px;
+    color: #505259;
+}
+
+.banner .main_input .inp_nav ul li{
+    float: left;
+    margin: 0 6px;
+}
+
+.banner .main_input .inp_nav ul li a:hover{
+    color: #f10215;
+}
+.banner .main_input .inp_nav ul .hasco a{
+    color: #f10215;
+}
+
+/* 右侧动态图广告 */
+
+.banner .inner .ad_gif{
+    width: 160px;
+    height: 60px;
+    float: right;
+    margin-top: 30px;
+    
+}
+.banner .inner .ad_gif img{
+    width: 160px;
+}
+
+/* 中心区域 */
+
+.main .fs{
+    width: 1510px;
+    height: 430px;
+    box-sizing: border-box;
+    border-radius: 7px;
+    padding: 14px;
+    margin: 0 auto;
+    background-color: white;
+    position: relative;
+    z-index: 2;
+}
+
+/* 左侧的导航栏 */
+
+.main .fs .left:hover{
+    height: auto;
+    overflow: visible;
+}
+.main .fs .left:hover ul{
+    overflow: visible;
+    height: auto;
+}
+.main .fs .left{
+    width: 250px;
+    background-color: #f7f8fc;
+    border-radius: 7px;
+    font-size: 14px;
+    padding-top: 5px;
+    height: 400px;
+    overflow: hidden;
+    float: left;
+    margin-right: 10px;
+    position: relative;
+}
+.main .fs .left .maodian{
+    position: absolute;
+    background-color: #f7f8fc;
+    height: 400px;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    width: 100%;
+    border-radius: 7px;
+}
+.main .fs .left ul li:hover{
+    background-color: lightgray;
+}
+.main .fs .left ul li a:hover{
+    color: #ff0f23;
+    text-decoration: underline;
+}
+.main .fs .left ul li a:hover .iconfont{
+    color: black;
+}
+.main .fs .left ul li{
+    width: 100%;
+    margin: 2.8px 0;
+    height: 33px;
+    /* background-color: red; */
+    line-height: 34px;
+    padding-left: 15px;
+    box-sizing: border-box;
+    position: relative;
+}
+.main .fs .left ul .fir_li{
+    margin-top: 0;
+}
+.main .fs .left ul li a{
+    text-align: center;
+    margin-left: 0;
+    transition: all 0.3s;
+}
+.main .fs .left ul li a .iconfont{
+    display: inline-block;
+    font-size: 16px;
+    width: 24px;
+    margin-right: 10px;
+}
+
+/* 二级菜单 */
+.main .fs .left ul .fir_li:hover .li_menu,
+.main .fs .left ul .sec_li:hover .li_menu,
+.main .fs .left ul .li3:hover .li_menu,
+.main .fs .left ul .li4:hover .li_menu,
+.main .fs .left ul .li5:hover .li_menu,
+.main .fs .left ul .li6:hover .li_menu,
+.main .fs .left ul .li7:hover .li_menu,
+.main .fs .left ul .li8:hover .li_menu,
+.main .fs .left ul .li9:hover .li_menu,
+.main .fs .left ul .li10:hover .li_menu,
+.main .fs .left ul .li11:hover .li_menu,
+.main .fs .left ul .li12:hover .li_menu,
+.main .fs .left ul .li13:hover .li_menu,
+.main .fs .left ul .li14:hover .li_menu,
+.main .fs .left ul .li15:hover .li_menu,
+.main .fs .left ul .li16:hover .li_menu,
+.main .fs .left ul .li17:hover .li_menu,
+.main .fs .left ul .li18:hover .li_menu {
+    display: block;
+}
+.main .fs .left ul .sec_li .li_menu{
+    top: -40px;
+}
+.main .fs .left ul li .li_menu{
+    position: absolute;
+    width: 1000px;
+    border: 1px solid #f10215;
+    left: 250px;
+    top: -5px;
+    display: none;
+    padding: 14px;
+    box-sizing: border-box;
+    border-radius: 7px;
+    z-index: 1;
+}
+.main .fs .left ul li .li_menu{
+    display: none;
+    background-color: white;
+
+}
+.main .fs .left ul li .li_menu .artical{
+    width: 85%;
+    margin: 0;
+}
+.main .fs .left ul li .li_menu .top{
+    width: 100%;
+}
+.main .fs .left ul li .li_menu .items{
+    width: 100%;
+    overflow: hidden;
+}
+.main .fs .left ul li .li_menu .items .title{
+    padding: 0 7px;
+    position: relative;
+    float: left;
+    font-weight: bolder;
+}
+.main .fs .left ul li .li_menu .items .title:hover .iconfont{
+    color: #f10215;
+}
+.main .fs .left ul li .li_menu .items .title .iconfont{
+    position: absolute;
+    margin-left: 40px;
+    left: 50px;
+}
+.main .fs .left ul li .li_menu .items .words{
+    float: right;
+    width: 85%;
+}
+.main .fs .left ul li .li_menu .items .words ul li{
+    float: left;
+    width: auto;
+    margin: 0;
+}
+.main .fs .left ul li .li_menu .items .words ul li:hover{
+    background-color: transparent;
+}
+.main .fs .left ul li .li_menu .items .words ul li a:hover{
+    color: #f10215;
+    text-decoration: underline;
+    
+}
+
+/* 右侧区域 */
+
+/* 顶部 */
+.main .fs .right{
+    width: 248px;
+    height: 410px;
+    border-radius: 7px;
+    float: right;
+    /* background-color: white; */
+    box-sizing: border-box;
+    padding: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+    text-align: center;
+}
+.main .fs .right .top{
+    width: 100%;
+    height: 270px;
+    background: linear-gradient(#f6e1eb,#fff7f8);
+    padding: 10px;
+    padding-bottom: 0;
+    box-sizing: border-box;
+    border-radius: 7px;
+}
+.main .fs .right .top .head_img{
+    width: 60px;
+    height: 60px;
+    background-color: aqua;
+    border-radius: 50%;
+    margin: 5px auto;
+}
+.main .fs .right .top .head_img img{
+    width: 60px;
+}
+.main .fs .right .top .decr{
+    width: 100%;
+    margin-top: 15px;
+}
+.main .fs .right .top .decr h2{
+    font-weight: bolder;
+    font-size: 18px;
+    margin: 5px auto;
+}
+.main .fs .right .top .decr span{
+    font-size: 14px;
+    color: #505259;
+}
+.main .fs .right .top button{
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    background-color: #ff0f23;
+    border-radius: 7px;
+    color: white;
+    font-size: 16px;
+    font-weight: bolder;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+.main .fs .right .top a{
+    font-size: 12px;
+    color: #505259;
+}
+
+/* 底部 */
+
+.main .fs .right .bottom_word{
+    /* width: 100%; */
+    height: 40px;
+    /* background-color: aqua; */
+    margin-top: 22px;
+    font-size: 14px;
+    text-align: center;
+}
+.main .fs .right .bottom_word .words{
+    width: 45px;
+    float: left;
+    margin: 0 3px;
+    position: relative;
+    
+}
+.main .fs .right .bottom_word .words h5{
+    font-weight: bolder;
+    margin-bottom: 5px;
+}
+.main .fs .right .bottom_word .words.hasspot .spot{
+    display: block;
+}
+
+/* 底部小图片区域 */
+
+.main .fs .right .bottom{
+    width: 228px;
+    height: 120px;
+    background-color: #f7f8fc;
+    margin-top: 15px;
+    border-radius: 7px;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+}
+.main .fs .right .bottom .inner{
+    width: 430px;
+    height: 114px;
+    border-radius: 7px;
+}
+.main .fs .right .bottom .inner .items{
+    width: 60px;
+    height: 50px;
+    float: left;
+    margin: 3px auto;
+    cursor: pointer;
+    color: #505259;
+    font-size: 12px;
+}
+.main .fs .right .bottom .items img{
+    width: 30px;
+}
+.main .fs .right .bottom .arrow{
+    width: 20px;
+    height: 25px;
+    background-color: #c6c6ca68;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+    position: absolute;
+    top: 45px;
+    right: 0;
+    font-size: 14px;
+    border-radius: 7px;
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+}
+
+/* 中部广告等区域 */
+
+.main .fs .center{
+    overflow: hidden;
+    margin: 0 10px;
+    height: 405px;
+    background-color: white;
+    border-radius: 7px;
+}
+.main .fs .center .cen_nav{
+    height: 50px;
+    border-radius: 7px;
+    line-height: 50px;
+    background-color: #f7f8fc;
+    /* padding: 10px;
+    box-sizing: border-box; */
+}
+.main .fs .center .cen_nav ul li{
+    float: left;
+    margin: 0 10px;
+    font-weight: bolder;
+}
+.main .fs .center .cen_nav ul li .iconfont{
+    font-size: 22px;
+    margin-right: 3px;
+}
+/* 珠宝文玩 */
+.main .fs .center .cen_nav ul li:nth-child(1) .iconfont { color: #f10215; }
+/* 司法拍卖 */
+.main .fs .center .cen_nav ul li:nth-child(2) .iconfont { color: #ff9900; }
+/* 企业购 */
+.main .fs .center .cen_nav ul li:nth-child(3) .iconfont { color: #2db7f5; }
+/* 手机数码 */
+.main .fs .center .cen_nav ul li:nth-child(4) .iconfont { color: #19be6b; }
+/* 家电城 */
+.main .fs .center .cen_nav ul li:nth-child(5) .iconfont { color: #ed3f14; }
+/* 配货中心 */
+.main .fs .center .cen_nav ul li:nth-child(6) .iconfont { color: #7265e6; }
+/* 政府补贴 */
+.main .fs .center .cen_nav ul li:nth-child(7) .iconfont { color: #ff4d4f; }
+/* DIY中心 */
+.main .fs .center .cen_nav ul li:nth-child(8) .iconfont { color: #13c2c2; }
+/* 全部频道 */
+.main .fs .center .cen_nav ul li:nth-child(9) .iconfont { color: #faad14; }
+
+/* 中心区的下半 */
+
+.main .fs .center .cen_art{
+    height: 340px;
+    background-color: white;
+    margin-top: 15px;
+}
+
+/* 轮播图 */
+
+.main .fs .center .carousell{
+    position: relative;
+    width: 480px;
+    height: 150px;
+    border-radius: 7px;
+    background-color: red;
+    float: left;
+}
+.main .fs .center .carousell .content_img{
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.main .fs .center .carousell .content_img .caro_img{
+    float: left;
+    height: 100%;
+    position: relative;
+}
+.main .fs .center .carousell .content_img .caro_img img{
+    width: 480px;
+    border-radius: 7px;
+}
+.main .fs .center .carousell .content_img .caro_img .decr{
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.main .fs .center .carousell:hover .left_arrow,
+.main .fs .center .carousell:hover .right_arrow{
+    display: block;
+}
+.main .fs .center .carousell .left_arrow,
+.main .fs .center .carousell .right_arrow{
+    position: absolute;
+    width: 25px;
+    height: 30px;
+    background-color: rgba(0, 0, 0, 0.473);
+    text-align: center;
+    line-height: 30px;
+    border-radius: 7px;
+    display: none;
+
+}
+.main .fs .center .carousell .left_arrow{
+    left:0;
+    top: 58px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.main .fs .center .carousell .right_arrow{
+    right: 0;
+    top: 58px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    
+}
+.main .fs .center .carousell .modal{
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    /* background-color: black; */
+    bottom: 8px;
+    left: 0;
+    padding: 5px 0;
+    padding-left: 15px;
+    box-sizing: border-box;
+}
+.main .fs .center .carousell .modal .choose{
+    width: 9px;
+    height: 9px;
+    background-color: rgba(255, 255, 255, 0.655);
+    border-radius: 50%;
+    margin: 0 5px;
+    float: left;
+}
+.main .fs .center .carousell .modal .choose.selected{
+    width: 18px;
+    border-radius: 7px;
+    background-color: white;
+}
+
+/* 其他区域 */
+
+.main .fs .center .cen_items{
+    /* width: 250px; */
+    /* min-width: 250px; */
+    height: 170px;
+    border-radius: 7px;
+    background-color: #f7f8fc;
+    float: left;
+    padding: 0 14px;
+    box-sizing: border-box;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+.main .fs .center .subsidy{
+    min-width: none;
+    width: 480px;
+    height: 150px;
+    float: right;
+    margin: 0;
+}
+.main .fs .center .cen_items .cen_title{
+    height: 30px;
+    line-height: 30px;
+}
+.main .fs .center .cen_items .cen_title .main_title{
+    font-weight: bolder;
+    font-size: 16px;
+}
+.main .fs .center .cen_items .cen_title .subs_title{
+    float: right;
+    font-size: 12px;
+    color: #ca9506;
+}
+.main .fs .center .cen_items .cen_arc .shoping_items{
+    width: 100px;
+    height: 120px;
+    float: left;
+    /* background-color: #2db7f5; */
+    margin: 0 5px;
+}
+.main .fs .center .cen_items .cen_arc .shoping_items .shoping_img{
+    width: 90px;
+    height: 90px;
+    margin: 0 auto;
+}
+.main .fs .center .cen_items .cen_arc .shoping_items .shoping_img img{
+    width: 90px;
+}
+.main .fs .center .cen_items .cen_arc .shoping_items .price span{
+    display: block;
+    text-align: center;
+    color: #fe273a;
+    font-weight: bolder;
+    font-size: 16px;
+}
+.main .fs .center .cen_items .cen_arc .shoping_items .price .sub{
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* 京东新品 */
+
+.main .fs .center .new_item{
+    min-width: 240px;
+}
+.main .fs .center .new_item .cen_arc .tag{
+    text-align: center;
+    background-color: white;
+    height: 110px;
+    line-height: 1.8;
+    border-radius: 7px;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-left: 0;
+}
+.main .fs .center .new_item .cen_arc .tag img{
+    width: 12px;
+    margin-right: 10px;
+}
+.main .fs .center .new_item .cen_arc .tag ul .fir_li{
+    background-color: #ff3333;
+    border-radius: 7px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    color: white;
+    margin-bottom: 5px;
+}
+.main .fs .center .cen_items .cen_arc{
+    display: flex;
+    justify-content: center;
+}
+/* 京东直播 */
+
+.main .fs .center .broadcast{
+    /* min-width: 230px;
+    max-width: 230px; */
+    width: 230px;
+}
+
+
+.main .fs .center .broadcast .cen_arc .shoping_items .price{
+    margin-top: 5px;
+}
+.main .fs .center .broadcast .cen_arc .shoping_items .price span{
+    font-weight: normal;
+}
+/* 京东秒杀 */
+
+.main .fs .center .discount .cen_arc .shoping_items .price span{
+    /* font-weight: normal; */
+    font-size: 14px;
+    display: inline;
+}
+.main .fs .center .discount .cen_arc .shoping_items .price .word{
+    font-weight: normal;
+}
+/* 9.9包邮 */
+
+.main .fs .center .shiping{
+    margin-right: 0;
+    width: 222px;
+}
+
+.main .fs .center .cen_bot_items .cen_title{
+    margin-bottom: 15px;
+}
+
+/* 背景广告 */
+
+.main .guanggao:hover{
+    width: 880px;
+    z-index: 2;
+}
+.main .guanggao:hover .esc{
+    display: block;
+}
+.main .guanggao{
+    position: absolute;
+    height: 430px;
+    width: 83px;
+    background-color: #19be6b;
+    top: 134px;
+    left: 5px;
+    overflow: hidden;
+    border-radius: 20px;
+    z-index: 1;
+    transition: all 0.5s;
+}
+.main .guanggao img{
+    width: 880px;
+}
+.main .guanggao .desc{
+    writing-mode: vertical-rl;
+    width: 40px;
+    height: 350px;
+    position: absolute;
+    left: 13px;
+    top: 45px;
+    background-color: white;
+    border-radius: 7px;
+    color: #129be2;
+    font-size: 38px;
+    text-align: center;
+    font-weight: bolder;
+}
+.main .guanggao .esc{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: rgba(0, 0, 0, 0.322);
+    color: white;
+    text-align: center;
+    font-weight: bolder;
+    line-height: 20px;
+    display: none;
+}
+
+/* 主区域内容 */
+
+.main .artical{
+    width: 1510px;
+    margin: 0 auto;
+    /* background-color: #f6e1eb; */
+    margin-top: 15px;
+    border-radius: 7px;
+    box-sizing: border-box;
+    padding-top: 10px;
+}
+.main .artical .art_nav{
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+    /* margin-top: 10px; */
+}
+.main .artical .art_nav .nav_items{
+    width: 110px;
+    height: 40px;
+    float: left;
+    background-color: #f7f8fc;
+    border-radius: 7px;
+    margin-right: 10px;
+    line-height: 40px;
+    text-align: center;
+}
+.main .artical .art_nav .selected{
+    background-color: #ffebf1;
+}
+.main .artical .art_nav .nav_items img{
+    width: 30px;
+    vertical-align: middle;
+}
+
+/* 商品区 */
+
+.main .artical .art_main .shoping_items:hover .inner{
+    width: 243px;
+    height: 373px;
+    border: 1px solid #f10215;
+}
+.main .artical .art_main .shoping_items:nth-child(6n){
+    margin-right: 0;
+}
+.main .artical .art_main{
+    width: 100%;
+}
+.main .artical .art_main .shoping_items{
+    width: 245px;
+    height: 375px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: coral; */
+    float: left;
+    margin-right: 8px;
+    cursor: pointer;
+}
+.main .artical .art_main .shoping_items .inner{
+    width: 240px;
+    height: 370px;
+    background-color: white;
+    border-radius: 7px;
+    box-sizing: border-box;
+    padding: 2px;
+    position: relative;
+
+}
+.main .artical .art_main .shoping_items .inner .shoping_img{
+    width: 237px;
+    height: 250px;
+    
+}
+.main .artical .art_main .shoping_items .inner img{
+    width: 237px;
+    border-radius: 7px;
+}
+.main .artical .art_main .shoping_items .inner .desc{
+    font-size: 16px;
+    width: 100%;
+    height: 32px;
+    overflow: hidden;
+    text-align: left;
+    font-weight: 500;
+    padding-top: 10px;
+}
+.main .artical .art_main .shoping_items .inner .desc p{
+    height: 100%;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.main .artical .art_main .shoping_items .inner .price{
+    width: 100%;
+    color: #ff0f23;
+    font-weight: bolder;
+    margin-top: 45px;
+}
+.main .artical .art_main .shoping_items .inner .price .icon{
+    font-size: 19px;
+}
+.main .artical .art_main .shoping_items .inner .price .price{
+    font-size: 26px;
+}
+.main .artical .art_main .shoping_items .inner .price .small_price{
+    font-size: 19px;
+}
+.main .artical .art_main .shoping_items .inner .price .words{
+    font-size: 12px;
+    color: #8c8c8c;
+}
+.main .artical .art_main .shoping_items .inner .jiahao{
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+    border-radius: 50%;
+    background-color: #ffebf1;
+    color: #f10215;
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+    text-align: center;
+}
+.main .artical .art_main .shoping_items .inner .jiahao:hover{
+    color: white;
+    background-color: #f10215;
+}
+.main .artical .art_main .background_imgs{
+    background-image: url("../imgs/shoping_items/background1.png");
+    background-repeat: no-repeat;
+    background-size: 255px;
+    background-position: left top;
+}
+.main .artical .art_main .shoping_items .inner .desc .tag{
+    background-color: #f10215;
+    color: white;
+    float: left;
+    font-size: 12px;
+    height: 16px;
+    box-sizing: border-box;
+    padding: 0 3px;
+    border-radius: 3px;
+    font-weight: 400;
+}
+.main .artical .art_main .shoping_items .inner .hastag p{
+    display: inline;
+}
+body.haslogin .login{
+    display: block;
+}
+.login {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background-color: #24242473;
+    z-index: 5;
+    display: none;
+}
+.login .fork{
+    position: absolute;
+    right: 4px;
+    top: 4px;
+    cursor: pointer;
+}
+.login .inner{
+    position: absolute;
+    inset: 0;
+    width: 1000px;
+    height: 450px;
+    margin: auto;
+    border-radius: 12px;
+    padding: 12px;
+    background-color: #fff;
+}
+.login .inner .left,.login .inner .right{
+    position: relative;
+    width: 430px;
+    height: 350px;
+    text-align: center;
+    /* background-color: #14fa6c; */
+    float: left;
+    margin: 60px 30px;
+    padding: 12px;
+    box-sizing: border-box;
+    padding-top: 35px;
+}
+.login .inner .left h2{
+    font-size: 24px;
+    font-weight: bolder;
+}
+.login .inner .left i{
+    color: red;
+    font-weight: bold;
+}
+.login .inner .left span{
+    margin-top: 16px;
+    display: inline-block;
+    /* font-weight: lighter; */
+    color: #666;
+
+}
+.login .inner .left span a{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.login .inner .left span .App{
+    color: #ff0000;
+    text-decoration: none;
+}
+.login .inner .left .code{
+    /* position: absolute; */
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    border: .5px solid #ccc;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-top: 25px; 
+    text-align: center;
+}
+.login .inner .left .code img {
+    width: 180px;
+    height: 180px;
+}
+
+.login .inner .right h2{
+    display: inline;
+    font-size: 22px;
+    font-weight: bolder;  
+    margin-right: 7px; 
+    cursor: pointer; 
+}
+.login .inner .right .selected{
+    color: #ff0f23;
+}
+.login .inner .right .password_login{
+   position: relative; 
+}
+.login .inner .right .message_login{
+    display: none;
+}
+.login .inner .right .password_login .form_item,
+.login .inner .right button{
+    width: 80%;
+    height: 40px;
+    border: 1px solid #ccc;
+    margin: 30px auto;
+    border-radius: 8px;
+    
+}
+.login .inner .right .password_login .form_item input[type="text"],
+.login .inner .right .password_login .form_item input[type="password"]{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    padding-left: 7px;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #f7f8fc;
+}
+.login .inner .right button{
+    margin-top: 10px;
+    background-color: #f10215;
+    color: white;
+    font-weight: bold;
+}
+.login .inner .right footer{
+    width: 100%;
+    margin: 0 auto;
+}
+.login .inner .right footer ul .break_line{
+    margin: 3px .5px 0 0 !important;
+    overflow: hidden;
+    margin: 14px 1px 0 0 ;
+    width: .5px;
+    height: 12px;
+    background-color: rgba(0, 0, 0, .2);
+}
+.login .inner .right footer ul li{
+    float: left;
+    margin: 0 17px;
+    text-align: center;
+    color: #5e665e;
+    font-size: 12px;
+    vertical-align: text-top;
+}
+.login .inner .right footer ul li i.icon-wx{
+    color: #19be6b;
+}
+.login .inner .right footer ul li i.icon-QQ-circle-fill-copy{
+    color: #129be2;
+    font-size: 20px;
+}
+
+

@@ -1,0 +1,29 @@
+.clearfix::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+.hasborder:hover{
+    border: .5px solid rgba(0,0,0,.06);
+    border-top: none;
+    border-bottom: none;
+    box-sizing: border-box;
+}
+.menu{
+    box-sizing: border-box;
+    padding: 14px;
+    border-radius: 7px;
+    border-top-left-radius: 0;
+    border: .5px solid rgba(0,0,0,.06);
+    z-index: 1;
+}
+.spot{
+    width: 8px;
+    height: 8px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    display: none;
+}
